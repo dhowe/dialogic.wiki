@@ -2,6 +2,8 @@
 
 ### An overview of the COMMANDs provided by Dialogic 
 
+&nbsp;
+
 #### GENERAL
 
 Each COMMAND begins a line and is followed by zero or more ARGUMENTS. 
