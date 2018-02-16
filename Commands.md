@@ -41,6 +41,7 @@ The SAY command accepts free text, optionally followed by metadata, which can be
 ```
 [SAY] FreeText [OptionalMetaData]
 ````
+
 Examples:
 ```
 CHAT LevelTwo
@@ -67,6 +68,7 @@ ASK Would you like to play a hand?
 ----------------
 
 **OPT**
+
 OPT is used when prompting the user, and generally follows an ASK command. Each OPT specifies an option that the user can choose.
 
 ```
