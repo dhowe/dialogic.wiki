@@ -1,4 +1,6 @@
-A brief overview of the COMMANDS provided by Dialogic. A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS. ARGUMENTS can be free text, LABELs, or META data in the form of key-value pairs.
+A brief overview of the COMMANDS provided by Dialogic. 
+
+A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS. ARGUMENTS can be free text, LABELs, or META data in the form of key-value pairs.
 
 LABELs are a way of referring to existing things in the world. LABELs must be a single word (no spaces) and usually follow some form of CamelCasing.
 
