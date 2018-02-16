@@ -1,4 +1,4 @@
-### A brief overview of the COMMANDs provided by Dialogic 
+### An overview of the COMMANDs provided by Dialogic 
 
 #### GENERAL
 
