@@ -2,7 +2,7 @@ A brief overview of the COMMANDS provided by Dialogic.
 
 A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS. ARGUMENTS can be free text, LABELs, VARIABLES, or META data in the form of key-value pairs. Optional elements of a COMMAND are shown below within square brackets [].
 
-LABELs are a way of referring to existing things in the Dialogic system. LABELs must be a single word (no spaces) and start with a letter or underscore. They usually follow some form of CamelCasing.
+LABELs are a way of referring to existing things in the Dialogic system. LABELs must be a single word (no spaces) and start with a letter or underscore. They usually follow some form of [CamelCasing](https://en.wikipedia.org/wiki/Camel_case).
 
 VARIABLES in Dialogic are preceded with a $. They generally come from the game environment itself, but can be accessed or modified via Dialogic commands. VARIABLES must be a single word (no spaces) and start with a letter or underscore.
 
