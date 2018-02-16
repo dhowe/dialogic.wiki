@@ -9,6 +9,7 @@ Each section of text in a Dialogic script is known as a CHAT. Each CHAT has a un
 The CHAT command 
 
 Example: 
+
 `CHAT Start`
 
 **SAY**
@@ -16,6 +17,7 @@ Example:
 SAY allows a character to speak. SAY is the _default_ command. If a line does not start with a command, than it is used b the system to be a SAY command.
 
 Example: 
+
 `SAY Welcome to the table.`
 `Welcome to the table.`
 
@@ -24,11 +26,13 @@ Example:
 ASK is for prompting the user, and is generally followed by one or more OPT commands. If no OPT commands are supplied, then a simple Yes/No pair is created.
 
 Example: 
+
 `ASK Would you like to play a hand?`
 
 **OPT**
 
 Example: 
+
 `ASK Would you like to play a hand?`
 `OPT Sure`
 `OPT No Thanks`
