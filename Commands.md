@@ -1,14 +1,16 @@
 A brief overview of the COMMANDS provided by Dialogic. 
 
-A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS. ARGUMENTS can be free text, LABELs, or META data in the form of key-value pairs.
+A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS. ARGUMENTS can be free text, LABELs, VARIABLES, or META data in the form of key-value pairs. Optional elements of a COMMAND are shown below within square brackets [].
 
-LABELs are a way of referring to existing things in the world. LABELs must be a single word (no spaces) and usually follow some form of CamelCasing.
+LABELs are a way of referring to existing things in the Dialogic system. LABELs must be a single word (no spaces) and start with a letter or underscore. They usually follow some form of CamelCasing.
 
-META data is specified with key-value pairs using the following format: {key1=value1,key2=value2,key3=value3}.
-Keys should never contain spaces. If a value contains a space, it must be enclosed in quotes, as follows:
+VARIABLES in Dialogic are preceded with a $. They generally come from the game environment itself, but can be accessed or modified via Dialogic commands. VARIABLES must be a single word (no spaces) and start with a letter or underscore.
+
+META data is specified with KEY-VALUE pairs using the following format: {key1=value1,key2=value2,key3=value3}.
+KEYS must be a single word (no spaces) and start with a letter or underscore. VALUES maybe be numbers, boolean values, or strings. If a VALUE contains a space, it must be enclosed in quotes, as follows:
 
 ````
-{key1=value1,key2=value2,key3="a multi-word value"}
+{key1=12,key2=False,key3="a multi-word value"}
 ````
 ----------------
 
@@ -24,9 +26,9 @@ Examples:
 CHAT Start
 SAY Hello
 ```
-The CHAT command accepts options META data after its LABEL. This data can be used with the FIND command to search for a CHAT that matches desired criteria.
+The CHAT command accepts a required LABEL, followed, optionally, by metadata, which can be used with the FIND command to search for CHATs matching desired criteria.
 ```
-CHAT Start {hasPair=true, level=advanced}
+CHAT Start {hasPair=true,level=advanced}
 SAY Hello
 ```
 
@@ -36,15 +38,28 @@ SAY Hello
 
 SAY allows a character to speak. SAY is the _default_ command. If a line does not start with a command, than it is assumed  to be a SAY command.
 
+The SAY command accepts free text, optionally followed by metadata, which can be used to control various display parameters.
+
+```
+[SAY] FreeText [OptionalMetaData]
+````
+Examples:
 ```
 CHAT LevelTwo
 SAY Welcome to the table.
-Welcome to the table.
+Thanks for coming
+SAY 
 ```
 
 **ASK**
 
 ASK is for prompting the user, and is generally followed by one or more OPT commands. If no OPT commands are supplied, then a simple Yes/No pair is created.
+
+The ASK command accepts free text, optionally followed by metadata, which can be used to control various display parameters.
+
+```
+ASK FreeText [OptionalMetaData]
+````
 
 ```
 ASK Would you like to play a hand?
