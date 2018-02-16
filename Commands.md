@@ -1,6 +1,6 @@
 A brief overview of the COMMANDS provided by Dialogic. 
 
-A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS. ARGUMENTS can be free text, NUMBERs, LABELs, VARIABLEs, or METADATA in the form of key-value pairs. Optional elements of a COMMAND are shown below within square brackets [].
+A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS. ARGUMENTS can be free text, NUMBERs, LABELs, VARIABLEs, or METADATA in the form of key-value pairs. Optional elements of a COMMAND are shown below within [square brackets].
 
 LABELs are a way of referring to existing things in the Dialogic system. LABELs must be a single word (no spaces) and start with a letter or underscore. They usually follow some form of [CamelCasing](https://en.wikipedia.org/wiki/Camel_case).
 
