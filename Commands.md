@@ -1,6 +1,6 @@
-A brief overview of the COMMANDS provided by Dialogic.
+A brief overview of the COMMANDS provided by Dialogic. A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS.
 
-A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS.
+----------------
 
 **CHAT**
 
