@@ -26,10 +26,8 @@ Example
 ```
 CHAT Start
 SAY Hello
-```
-
-```
-CHAT Start {hasPair=true,level=advanced}
+ 
+CHAT PartTwo {hasPair=true,level=advanced}
 SAY Hello
 ```
 
@@ -64,7 +62,7 @@ The ASK command accepts free text, optionally followed by metadata, which can be
 ```
 ASK FreeText [OptionalMetaData]
 ````
-
+Example
 ```
 ASK Would you like to play a hand?
 ```
