@@ -10,16 +10,19 @@ The CHAT command
 
 Example: 
 
-`CHAT Start`
+```
+CHAT Start
+```
 
 **SAY**
 
 SAY allows a character to speak. SAY is the _default_ command. If a line does not start with a command, than it is used b the system to be a SAY command.
 
 Example: 
-
-`SAY Welcome to the table.`
-`Welcome to the table.`
+```
+SAY Welcome to the table.
+Welcome to the table.
+```
 
 **ASK**
 
@@ -27,15 +30,19 @@ ASK is for prompting the user, and is generally followed by one or more OPT comm
 
 Example: 
 
-`ASK Would you like to play a hand?`
+```
+ASK Would you like to play a hand?
+```
 
 **OPT**
 
 Example: 
 
-`ASK Would you like to play a hand?`
-`OPT Sure`
-`OPT No Thanks`
+```
+ASK Would you like to play a hand?
+OPT Sure
+OPT No Thanks
+```
 
 **DO**
 
