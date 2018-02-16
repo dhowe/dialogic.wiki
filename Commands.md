@@ -1,6 +1,6 @@
 A brief overview of the COMMANDS provided by Dialogic. 
 
-A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS. ARGUMENTS can be free text, LABELs, VARIABLES, or META data in the form of key-value pairs. Optional elements of a COMMAND are shown below within square brackets [].
+A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS. ARGUMENTS can be free text, NUMBERs, LABELs, VARIABLEs, or METADATA in the form of key-value pairs. Optional elements of a COMMAND are shown below within square brackets [].
 
 LABELs are a way of referring to existing things in the Dialogic system. LABELs must be a single word (no spaces) and start with a letter or underscore. They usually follow some form of [CamelCasing](https://en.wikipedia.org/wiki/Camel_case).
 
@@ -10,7 +10,8 @@ META data is specified with KEY-VALUE pairs using the following format: {key1=va
 KEYS must be a single word (no spaces) and start with a letter or underscore. VALUES maybe be numbers (1, 2.5, 0.2), boolean values (true, false), or strings. If a string VALUE contains a space, it _must_ be enclosed in quotes, as follows:
 `{key1=12,key2=False,key3="a multi-word value"}`.
 
-----------------
+***
+
 
 **CHAT**
 
@@ -31,7 +32,8 @@ CHAT PartTwo {hasPair=true,level=advanced}
 SAY I've got a pair!
 ```
 
-----------------
+***
+
 
 **SAY**
 
@@ -51,7 +53,8 @@ Thanks for coming
 SAY I feel lucky {size=large}
 ```
 
-----------------
+***
+
 
 **ASK**
 
@@ -66,7 +69,9 @@ Example
 ```
 ASK Would you like to play a hand?
 ```
-----------------
+
+***
+
 
 **OPT**
 
@@ -84,7 +89,8 @@ OPT Sure
 OPT No Thanks
 ```
 
-----------------
+***
+
 
 **DO**
 
@@ -96,21 +102,47 @@ Example
 ```
 DO LoseGrimace [strength=5]
 ```
-----------------
+
+***
+
+**GO**
+
+GO accepts a single LABEL used to specify the next CHAT to jump to.
+```
+GO TheLabel
+```
+Example
+```
+GO Chat27
+```
+
+***
+
+
+**FIND**
+FIND is used to do a fuzzy search for the next CHAT, according to supplied criteria. The FIND command accepts any number of metadata key-value pairs specifying criteria to match. The highest scoring CHAT that does not violate any of these criteria is located, and the system then branches to this CHAT.
+```
+FIND MetaData
+```
+Example
+```
+FIND {day=monday,level=10,emotion=happy}
+```
+
+***
 
 
 **WAIT**
 
-----------------
+WAIT is used to pause for a period of time. The WAIT command accepts a single number specifying the time to wait in seconds. 
+```
+WAIT Number
+```
+Example
+```
+WAIT 3.5
+```
 
-
-**FIND**
-
-----------------
-
-
-**GO**
-
-----------------
+***
 
 &nbsp;
