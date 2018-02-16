@@ -13,7 +13,7 @@ KEYS must be a single word (no spaces) and start with a letter or underscore. VA
 ***
 
 
-####CHAT
+#### CHAT
 
 Each section of text in a Dialogic script is known as a CHAT. Each CHAT has a unique LABEL and contains one or more COMMANDS. When a CHAT is run, each COMMAND is executed in order, until all have been run, or the system jumps to a new CHAT. 
 
@@ -35,7 +35,7 @@ SAY I've got a pair!
 ***
 
 
-####SAY
+#### SAY
 
 SAY allows a character to speak. SAY is the _default_ command. If a line does not start with a command, than it is assumed  to be a SAY command.
 
