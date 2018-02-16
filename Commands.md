@@ -30,7 +30,8 @@ CHAT Start {hasPair=true,level=advanced}
 SAY Hello
 ```
 
-&nbsp;
+----------------
+
 
 **SAY**
 
@@ -48,7 +49,9 @@ SAY Welcome to the table.
 Thanks for coming
 SAY I feel lucky {size=large}
 ```
-&nbsp;
+
+----------------
+
 **ASK**
 
 ASK is for prompting the user, and is generally followed by one or more OPT commands. If no OPT commands are supplied, then a simple Yes/No pair is created.
@@ -62,7 +65,8 @@ ASK FreeText [OptionalMetaData]
 ```
 ASK Would you like to play a hand?
 ```
-&nbsp;
+----------------
+
 **OPT**
 OPT is used when prompting the user, and generally follows an ASK command. Each OPT specifies an option that the user can choose.
 
@@ -77,7 +81,7 @@ ASK Would you like to play a hand?
 OPT Sure
 OPT No Thanks
 ```
-&nbsp;
+----------------
 
 **DO**
 DO is used to trigger actions (animations, transitions, sounds, etc.) in the game environment. The DO command accepts a label, optionally followed by metadata, which can be used to supply arguments to the triggered action.
@@ -88,17 +92,18 @@ Examples:
 ```
 DO LoseGrimace [strength=5]
 ```
-&nbsp;
+----------------
+
 
 **WAIT**
-&nbsp;
+----------------
+
 
 **FIND**
-&nbsp;
+----------------
+
 
 **GO**
-
-&nbsp;
 
 ----------------
 
