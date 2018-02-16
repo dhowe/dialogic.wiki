@@ -16,15 +16,18 @@ KEYS must be a single word (no spaces) and start with a letter or underscore. VA
 
 Each section of text in a Dialogic script is known as a CHAT. Each CHAT has a unique LABEL and contains one or more COMMANDS. When a CHAT is run, each COMMAND is executed in order, until all have been run, or the system jumps to a new CHAT. 
 
+The CHAT command accepts a required LABEL, followed, optionally, by metadata, which can be used with the FIND command to search for CHATs matching desired criteria.
+
 ```
 CHAT TheLabel [OptionalMetaData]
 ````
-Examples:
+
+Example
 ```
 CHAT Start
 SAY Hello
 ```
-The CHAT command accepts a required LABEL, followed, optionally, by metadata, which can be used with the FIND command to search for CHATs matching desired criteria.
+
 ```
 CHAT Start {hasPair=true,level=advanced}
 SAY Hello
@@ -42,7 +45,7 @@ The SAY command accepts free text, optionally followed by metadata, which can be
 [SAY] FreeText [OptionalMetaData]
 ````
 
-Examples:
+Example
 ```
 CHAT LevelTwo
 SAY Welcome to the table.
@@ -75,7 +78,7 @@ OPT is used when prompting the user, and generally follows an ASK command. Each 
 [OPT] FreeText [#LABEL]
 ```
 
-Examples:
+Example
 ```
 CHAT LevelOne
 ASK Would you like to play a hand?
@@ -91,7 +94,7 @@ DO is used to trigger actions (animations, transitions, sounds, etc.) in the gam
 ```
 DO TheLabel [OptionalMetaData]
 ```
-Examples:
+Example
 ```
 DO LoseGrimace [strength=5]
 ```
