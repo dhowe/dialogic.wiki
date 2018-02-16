@@ -15,12 +15,10 @@ Keys should never contain spaces. If a value contains a space, it must be enclos
 **CHAT**
 
 Each section of text in a Dialogic script is known as a CHAT. Each CHAT has a unique LABEL and contains one or more COMMANDS. When a CHAT is run, each COMMAND is executed in order, until all have been run, or the system jumps to a new CHAT. 
-
 ```
 CHAT Start
 SAY Hello
 ```
-
 The CHAT command accepts options META data after its LABEL. This data can be used with the FIND command to search for a CHAT that matches desired criteria.
 ```
 CHAT Start
