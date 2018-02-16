@@ -1,4 +1,4 @@
-A brief overview of the COMMANDS provided by Dialogic. 
+### A brief overview of the COMMANDS provided by Dialogic. 
 
 A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS. ARGUMENTS can be free text, NUMBERs, LABELs, VARIABLEs, or METADATA in the form of key-value pairs. Optional elements of a COMMAND are shown below within [square brackets].
 
