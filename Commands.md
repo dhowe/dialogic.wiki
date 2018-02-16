@@ -56,7 +56,7 @@ SAY I feel lucky {size=large}
 ***
 
 
-**ASK**
+#### ASK
 
 ASK is for prompting the user, and is generally followed by one or more OPT commands. If no OPT commands are supplied, then a simple Yes/No pair is created.
 
@@ -73,7 +73,7 @@ ASK Would you like to play a hand?
 ***
 
 
-**OPT**
+#### OPT
 
 OPT is used when prompting the user, and generally follows an ASK command. Each OPT specifies an option that the user can choose.
 
@@ -92,7 +92,7 @@ OPT No Thanks
 ***
 
 
-**DO**
+#### DO
 
 DO is used to trigger actions (animations, transitions, sounds, etc.) in the game environment. The DO command accepts a label, optionally followed by metadata, which can be used to supply arguments to the triggered action.
 ```
@@ -105,7 +105,7 @@ DO LoseGrimace [strength=5]
 
 ***
 
-**GO**
+#### GO
 
 GO accepts a single LABEL used to specify the next CHAT to jump to.
 ```
@@ -119,7 +119,7 @@ GO Chat27
 ***
 
 
-**FIND**
+#### FIND
 
 FIND is used to do a fuzzy search for the next CHAT, according to supplied criteria. The FIND command accepts any number of metadata key-value pairs specifying criteria to match. The highest scoring CHAT that does not violate any of these criteria is located, and the system then branches to this CHAT.
 ```
@@ -133,7 +133,7 @@ FIND {day=monday,level=10,emotion=happy}
 ***
 
 
-**WAIT**
+#### WAIT
 
 WAIT is used to pause for a period of time. The WAIT command accepts a single number specifying the time to wait in seconds. 
 ```
