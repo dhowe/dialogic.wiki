@@ -3,6 +3,7 @@
 ### An overview of the COMMANDs provided by Dialogic 
 
 &nbsp;
+
 Each COMMAND begins a line and is followed by zero or more ARGUMENTS. 
 
 ARGUMENTS can be free text, NUMBERs, LABELs, VARIABLEs, or METADATA in the form of key-value pairs. Optional elements of a COMMAND are shown below within [square brackets].
