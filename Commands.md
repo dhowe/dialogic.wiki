@@ -30,6 +30,8 @@ CHAT Start
 SAY Hello
 ```
 
+&nbsp;
+
 **SAY**
 
 SAY allows a character to speak. SAY is the _default_ command. If a line does not start with a command, than it is assumed  to be a SAY command.
