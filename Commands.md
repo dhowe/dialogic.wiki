@@ -26,7 +26,7 @@ SAY Hello
 ```
 The CHAT command accepts options META data after its LABEL. This data can be used with the FIND command to search for a CHAT that matches desired criteria.
 ```
-CHAT Start
+CHAT Start {hasPair=true, level=advanced}
 SAY Hello
 ```
 
