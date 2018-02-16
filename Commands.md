@@ -28,7 +28,7 @@ CHAT Start
 SAY Hello
  
 CHAT PartTwo {hasPair=true,level=advanced}
-SAY Hello
+SAY I've got a pair!
 ```
 
 ----------------
