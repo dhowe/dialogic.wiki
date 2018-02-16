@@ -9,7 +9,6 @@ VARIABLES in Dialogic are preceded with a $. They generally come from the game e
 META data is specified with KEY-VALUE pairs using the following format: {key1=value1,key2=value2,key3=value3}.
 KEYS must be a single word (no spaces) and start with a letter or underscore. VALUES maybe be numbers (1, 2.5, 0.2), boolean values (true, false), or strings. If a string VALUE contains a space, it _must_ be enclosed in quotes, as follows:
 `{key1=12,key2=False,key3="a multi-word value"}`
-
 ----------------
 
 **CHAT**
@@ -31,7 +30,6 @@ SAY Hello
 ```
 
 ----------------
-
 
 **SAY**
 
@@ -81,9 +79,11 @@ ASK Would you like to play a hand?
 OPT Sure
 OPT No Thanks
 ```
+
 ----------------
 
 **DO**
+
 DO is used to trigger actions (animations, transitions, sounds, etc.) in the game environment. The DO command accepts a label, optionally followed by metadata, which can be used to supply arguments to the triggered action.
 ```
 DO TheLabel [OptionalMetaData]
@@ -96,10 +96,12 @@ DO LoseGrimace [strength=5]
 
 
 **WAIT**
+
 ----------------
 
 
 **FIND**
+
 ----------------
 
 
