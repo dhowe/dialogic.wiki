@@ -120,6 +120,7 @@ GO Chat27
 
 
 **FIND**
+
 FIND is used to do a fuzzy search for the next CHAT, according to supplied criteria. The FIND command accepts any number of metadata key-value pairs specifying criteria to match. The highest scoring CHAT that does not violate any of these criteria is located, and the system then branches to this CHAT.
 ```
 FIND MetaData
