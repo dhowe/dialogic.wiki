@@ -7,7 +7,7 @@ LABELs are a way of referring to existing things in the Dialogic system. LABELs 
 VARIABLES in Dialogic are preceded with a $. They generally come from the game environment itself, but can be accessed or modified via Dialogic commands. VARIABLES must be a single word (no spaces) and start with a letter or underscore.
 
 META data is specified with KEY-VALUE pairs using the following format: {key1=value1,key2=value2,key3=value3}.
-KEYS must be a single word (no spaces) and start with a letter or underscore. VALUES maybe be numbers, boolean values, or strings. If a VALUE contains a space, it must be enclosed in quotes, as follows:
+KEYS must be a single word (no spaces) and start with a letter or underscore. VALUES maybe be numbers (1, 2.5, 0.2), boolean values (true, false), or strings. If a string VALUE contains a space, it _must_ be enclosed in quotes, as follows:
 
 ````
 {key1=12,key2=False,key3="a multi-word value"}
@@ -48,9 +48,9 @@ Examples:
 CHAT LevelTwo
 SAY Welcome to the table.
 Thanks for coming
-SAY 
+SAY I feel lucky {size=large}
 ```
-
+&nbsp;
 **ASK**
 
 ASK is for prompting the user, and is generally followed by one or more OPT commands. If no OPT commands are supplied, then a simple Yes/No pair is created.
@@ -64,21 +64,39 @@ ASK FreeText [OptionalMetaData]
 ```
 ASK Would you like to play a hand?
 ```
-
+&nbsp;
 **OPT**
 OPT is used when prompting the user, and generally follows an ASK command. Each OPT specifies an option that the user can choose.
 
+```
+[OPT] FreeText [#LABEL]
+```
+
+Examples:
 ```
 CHAT LevelOne
 ASK Would you like to play a hand?
 OPT Sure
 OPT No Thanks
 ```
+&nbsp;
 
 **DO**
+DO is used to trigger actions (animations, transitions, sounds, etc.) in the game environment. The DO command accepts a label, optionally followed by metadata, which can be used to supply arguments to the triggered action.
+```
+DO TheLabel [OptionalMetaData]
+```
+Examples:
+```
+DO LoseGrimace [strength=5]
+```
+&nbsp;
 
 **WAIT**
+&nbsp;
 
 **FIND**
+&nbsp;
 
 **GO**
+&nbsp;
