@@ -1,17 +1,22 @@
 &nbsp;
 
-### A brief overview of the COMMANDS provided by Dialogic 
+### A brief overview of the COMMANDs provided by Dialogic 
 
-&nbsp;
+#### General
 
-A COMMAND should begin a line, and can be followed by zero or more ARGUMENTS. ARGUMENTS can be free text, NUMBERs, LABELs, VARIABLEs, or METADATA in the form of key-value pairs. Optional elements of a COMMAND are shown below within [square brackets].
+Each COMMAND begins a line and is followed by zero or more ARGUMENTS. 
+
+ARGUMENTS can be free text, NUMBERs, LABELs, VARIABLEs, or METADATA in the form of key-value pairs. Optional elements of a COMMAND are shown below within [square brackets].
 
 LABELs are a way of referring to existing things in the Dialogic system. LABELs must be a single word (no spaces) and start with a letter or underscore. They usually follow some form of [CamelCasing](https://en.wikipedia.org/wiki/Camel_case).
 
 VARIABLES in Dialogic are preceded with a $. They generally come from the game environment itself, but can be accessed or modified via Dialogic commands. VARIABLES must be a single word (no spaces) and start with a letter or underscore.
 
 META data is specified with KEY-VALUE pairs using the following format: {key1=value1,key2=value2,key3=value3}.
-KEYS must be a single word (no spaces) and start with a letter or underscore. VALUES maybe be numbers (1, 2.5, 0.2), boolean values (true, false), or strings. If a string VALUE contains a space, it _must_ be enclosed in quotes, as follows:
+
+KEYS must be a single word (no spaces) and start with a letter or underscore. 
+
+VALUES maybe be numbers (1, 2.5, 0.2), boolean values (true, false), or strings. If a string VALUE contains a space, it _must_ be enclosed in quotes, as follows:
 `{key1=12,key2=False,key3="a multi-word value"}`.
 
 ***
