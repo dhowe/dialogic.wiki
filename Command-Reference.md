@@ -1,5 +1,5 @@
 
-**Commands**:  [CHAT](#chat), [SAY](#say), [ASK](#ask), [OPT](#opt), [DO](#do), [GO](#go), [FIND](#find), [WAIT](#wait), [SET](#set)
+**Quick Links**:  [CHAT](#chat), [SAY](#say), [ASK](#ask), [OPT](#opt), [DO](#do), [GO](#go), [FIND](#find), [WAIT](#wait), [SET](#set)
 
 | &nbsp; | &nbsp; |
 | ------------- | ------------- |
