@@ -6,6 +6,14 @@
 | ------------- | ------------- |
 | COMMAND  | Begins a line and may be followed by one or more ARGUMENTs  |
 | ARGUMENT  | Is either free-text, a NUMBER, a LABEL, or a VARIABLE. Optional elements of commands are shown below within [square brackets]  |
+| NUMBER | Text |
+| LABEL | Text |
+| VARIABLE | Text |
+| METADATA | Text |
+| KEY | Text |
+| VALUE | Text |
+
+
 
 &nbsp;
 
