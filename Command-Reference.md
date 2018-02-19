@@ -4,9 +4,9 @@
 
 &nbsp;
 
-Each COMMAND begins a line and is followed by zero or more ARGUMENTS. 
+COMMANDs begins a line and may be followed by one or more ARGUMENTs. 
 
-ARGUMENTS can be free-text, NUMBERs, LABELs, or VARIABLEs. Optional elements of commands are shown below within [square brackets].
+ARGUMENTs can be free-text, NUMBERs, LABELs, or VARIABLEs. Optional elements of commands are shown below within [square brackets].
 
 LABELs are a way of referring to existing things in the Dialogic system. Labels must be a single word (no spaces) and start with a letter or underscore. Labels usually follow some form of [CamelCasing](https://en.wikipedia.org/wiki/Camel_case). To create a new label (e.g. to name a new Chat), just use its name. To refer to an existing label (e.g. to jump to a Chat), prepend the # character to the name: `GO #TheChatName`
 
