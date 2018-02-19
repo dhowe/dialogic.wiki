@@ -17,9 +17,10 @@ VARIABLES in Dialogic are preceded with a $. They generally originate from the g
 METADATA is specified with KEY-VALUE pairs using the following format: `{key1=value1, key2=value2, key3=value3}`.
 
 Each metadata KEY must be a single word (no spaces) and start with a letter or underscore. Each VALUE must be a number (1, 2.5, 0.2), a boolean (true, false), or a string. 
-
+<!--
 If a string VALUE contains a space, it _must_ be enclosed in quotes, as follows:
 `{key1=12, key2=False, key3="a multi-word value"}`.
+-->
 
 &nbsp;
 
