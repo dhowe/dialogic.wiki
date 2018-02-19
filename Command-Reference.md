@@ -4,6 +4,13 @@
 
 &nbsp;
 
+| Element  | Description |
+| ------------- | ------------- |
+| COMMAND  | Begins a line and may be followed by one or more ARGUMENTs  |
+| ARGUMENT  | Is either free-text, a NUMBER, a LABEL, or a VARIABLE. Optional elements of commands are shown below within [square brackets]  |
+
+&nbsp;
+
 **COMMAND**s begins a line and may be followed by one or more ARGUMENTs. 
 
 **ARGUMENT**s can be free-text, NUMBERs, LABELs, or VARIABLEs. Optional elements of commands are shown below within [square brackets].
