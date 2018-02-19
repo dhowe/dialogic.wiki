@@ -4,7 +4,7 @@
 
 &nbsp;
 
-| Element  | Description |
+
 | ------------- | ------------- |
 | COMMAND  | Begins a line and may be followed by one or more ARGUMENTs  |
 | ARGUMENT  | Is either free-text, a NUMBER, a LABEL, or a VARIABLE. Optional elements of commands are shown below within [square brackets]  |
