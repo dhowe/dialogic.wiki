@@ -8,6 +8,8 @@ COMMANDs begins a line and may be followed by one or more ARGUMENTs.
 
 ARGUMENTs can be free-text, NUMBERs, LABELs, or VARIABLEs. Optional elements of commands are shown below within [square brackets].
 
+NUMBERS are either integers or decimals (1, 1.0, 1.3, -2.44) and, when describing _timing_, are expected to refer to _seconds_.
+
 LABELs are a way of referring to existing things in the Dialogic system. Labels must be a single word (no spaces) and start with a letter or underscore. Labels usually follow some form of [CamelCasing](https://en.wikipedia.org/wiki/Camel_case). To create a new label (e.g. to name a new Chat), just use its name. To refer to an existing label (e.g. to jump to a Chat), prepend the # character to the name: `GO #TheChatName`
 
 VARIABLES in Dialogic are preceded with a $. They generally originate from the game environment itself, but can be created, accessed or modified via Dialogic commands. Variables must be a single word (no spaces) and start with a letter or underscore.To create a new variable (e.g. via the SET command), just use its name. To refer to an existing variable (e.g. to SAY the variables value), prepend the $ character: `SAY The fiddle was $age years old.` 
