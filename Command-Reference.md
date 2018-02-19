@@ -1,9 +1,5 @@
 
-### The COMMANDs provided by Dialogic 
-
 [CHAT](#chat), [SAY](#say), [ASK](#ask), [OPT](#opt), [DO](#do), [GO](#go), [FIND](#find), [WAIT](#wait), [SET](#set)
-
-### How Dialogic COMMANDS work
 
 |  | &nbsp; |
 | ------------- | ------------- |
