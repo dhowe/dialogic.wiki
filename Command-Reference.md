@@ -4,7 +4,7 @@
 
 &nbsp;
 
-COMMANDs begins a line and may be followed by one or more ARGUMENTs. 
+__COMMAND__s begins a line and may be followed by one or more ARGUMENTs. 
 
 ARGUMENTs can be free-text, NUMBERs, LABELs, or VARIABLEs. Optional elements of commands are shown below within [square brackets].
 
