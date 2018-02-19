@@ -1,11 +1,7 @@
 
 ### An overview of the COMMANDs provided by Dialogic 
 
-&nbsp;
-
 [CHAT](#chat), [CHAT](#chat), [CHAT](#chat), [CHAT](#chat), [CHAT](#chat), [CHAT](#chat), [CHAT](#chat), [CHAT](#chat), 
-
-&nbsp;
 
 |  | &nbsp; |
 | ------------- | ------------- |
