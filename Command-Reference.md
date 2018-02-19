@@ -99,6 +99,11 @@ CHAT LevelOne
 ASK Would you like to play a hand?
 OPT Sure
 OPT No Thanks
+
+CHAT Level2
+ASK Would you like to a different game?
+OPT Sure #ChooseGame
+OPT No Thanks #Goodbye
 ```
 
 ***
