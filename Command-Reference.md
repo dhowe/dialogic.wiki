@@ -1,7 +1,7 @@
 
 [CHAT](#chat), [SAY](#say), [ASK](#ask), [OPT](#opt), [DO](#do), [GO](#go), [FIND](#find), [WAIT](#wait), [SET](#set)
 
-|  | &nbsp; |
+| &nbsp; | &nbsp; |
 | ------------- | ------------- |
 | **COMMAND**  | Begins a line and may be followed by one or more ARGUMENTs  |
 | **ARGUMENT**  | Is either _free-text_, a NUMBER, a LABEL, a VARIABLE or METADATA. Optional elements of commands are shown below within [square brackets]  |
