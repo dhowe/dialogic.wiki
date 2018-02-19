@@ -160,4 +160,19 @@ WAIT 3.5
 
 ***
 
+#### SET
+
+SET is used to create or modify a variable
+```
+SET Label Value
+```
+Example
+```
+CHAT c1
+SET Rounds 2
+SAY You have completed $Rounds levels
+```
+
+***
+
 &nbsp;
