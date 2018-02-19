@@ -6,8 +6,8 @@
 | ------------- | ------------- |
 | **COMMAND**  | Begins a line and may be followed by one or more ARGUMENTs  |
 | **ARGUMENT**  | Is either free-text, a NUMBER, a LABEL, or a VARIABLE. Optional elements of commands are shown below within [square brackets]  |
-| **NUMBER** | Text |
-| **LABEL** | Text |
+| **NUMBER** |  Are either integers or decimals (1, 1.0, 1.3, -2.44) and, when describing _timing_, are expected to refer to _seconds_ |
+| **LABEL** | Is a way of referring to an existing entity in the Dialogic system. Labels must be a single word (no spaces) and start with a letter or underscore. Labels usually follow some form of [CamelCasing](https://en.wikipedia.org/wiki/Camel_case). To create a new label (e.g. to name a new Chat), just use its name. To refer to an existing label (e.g. to jump to a Chat), prepend the # character to the name: `GO #TheChatName` |
 | **VARIABLE** | Text |
 | **METADATA** | Text |
 | **KEY** | Text |
