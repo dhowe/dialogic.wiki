@@ -8,10 +8,10 @@
 | **ARGUMENT**  | Is either free-text, a NUMBER, a LABEL, or a VARIABLE. Optional elements of commands are shown below within [square brackets]  |
 | **NUMBER** |  Are either integers or decimals (1, 1.0, 1.3, -2.44) and, when describing _timing_, are expected to refer to _seconds_ |
 | **LABEL** | Is a way of referring to an existing entity in the Dialogic system. Labels must be a single word (no spaces) and start with a letter or underscore. Labels usually follow some form of [CamelCasing](https://en.wikipedia.org/wiki/Camel_case). To create a new label (e.g. to name a new Chat), just use its name. To refer to an existing label (e.g. to jump to a Chat), prepend the # character to the name: `GO #TheChatName` |
-| **VARIABLE** | Text |
-| **METADATA** | Text |
-| **KEY** | Text |
-| **VALUE** | Text |
+| **VARIABLE** | Is preceded with a $. Variables generally originate from the game environment itself, but can be created, accessed or modified within Dialogic. Variables must be a single word (no spaces) and start with a letter or underscore.To create a new variable (e.g. via the SET command), just use its name. To refer to an existing variable (e.g. to SAY the variables value), prepend the $ character: `SAY The fiddle was $age years old.`  |
+| **METADATA** | Is specified with KEY-VALUE pairs using the following format: `{key1=value1, key2=value2, key3=value3}`|
+| **KEY** | Metadata keys must be a single word (no spaces) and start with a letter or underscore |
+| **VALUE** | Metadata a number (1, 2.5, 0.2), a boolean (true, false), or a string without spaces  |
 
 
 
