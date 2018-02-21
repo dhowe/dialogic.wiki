@@ -141,6 +141,7 @@ FIND MetaData
 Example
 ```
 FIND {day=monday,level=10,emotion=happy}
+FIND {day!=monday,level>=10,emotion^=h}
 ```
 
 ***
