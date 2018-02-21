@@ -126,7 +126,7 @@ GO TheLabel
 ```
 Example
 ```
-GO Chat27
+GO #Chat27
 ```
 
 ***
