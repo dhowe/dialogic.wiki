@@ -113,7 +113,7 @@ DO TheLabel [OptionalMetaData]
 ```
 Example
 ```
-DO LoseGrimace [strength=5]
+DO #LoseGrimace [strength=5]
 ```
 
 ***
