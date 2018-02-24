@@ -134,7 +134,7 @@ GO #Chat27
 
 #### FIND
 
-FIND is used to do a fuzzy search for the next CHAT, according to supplied criteria. The FIND command accepts any number of metadata key-value pairs specifying criteria to match. The highest scoring CHAT that does not violate any of these criteria is located, and the system then branches to this CHAT. FIND allows comparison operators in its MetaData, which include: >, <, >=, <=, !=, ^=, $=, *=.
+FIND is used to do a fuzzy search for the next CHAT, according to supplied criteria. The FIND command accepts any number of metadata key-value pairs specifying criteria to match. The highest scoring CHAT that does not violate any of these criteria is located, and the system then branches to this CHAT. FIND allows comparison operators in its MetaData, including include: >, <, >=, <=, != (not equal), ^=(startsWith), $=(endsWith), and *=(matches).
 ```
 FIND MetaData
 ```
@@ -142,6 +142,7 @@ Example
 ```
 FIND {day=monday,level=10,emotion=happy}
 FIND {day!=monday,level>=10,emotion^=h}
+FIND {day!=monday,level<10,emotion*=(happy|excited)}
 ```
 
 ***
