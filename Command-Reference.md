@@ -163,7 +163,7 @@ WAIT 3.5
 
 #### SET
 
-SET is used to create or modify a variable
+SET is used to create or modify a variable. Variables generally originate from the game environment itself, but can also be created, accessed or modified within Dialogic. 
 ```
 SET Label Value
 ```
