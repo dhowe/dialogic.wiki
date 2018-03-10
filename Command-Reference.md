@@ -134,11 +134,11 @@ GO #Chat27
 
 #### FIND
 
-FIND is used to do a fuzzy search for the next CHAT, according to criteria that you supply. The FIND command accepts any number of metadata key-value pairs specifying criteria to match. The highest scoring CHAT that does not violate any of these criteria is located, and the system then branches to this CHAT. 
+FIND is used to do a fuzzy search for the next CHAT, according to criteria that you supply. The FIND command accepts any number of metadata key-value pairs specifying constraints to match. The highest scoring CHAT that does not violate any of the constraints is located, and the system then branches to this CHAT. 
 
-FIND allows comparison operators in its metadata, including include: >, <, >=, <=, != (not equal), ^= (startsWith), $= (endsWith), and *= (matches). 
+Normally, CHATs will match a constraint if they do not have the given key in their metadata _or_ it is present and matches. Prepending the strict operator (!) to a key signifies that the key MUST be both present _and_ matching. 
 
-Normally, CHATs will match if they either do not have the given key in their metadata OR it is present and matches. Prepending the strict operator (!) to a key signifies that the key MUST be both present _and_ matching. 
+FIND allows comparison operators in its metadata, including: >, <, >=, <=, != (not equal), ^= (startsWith), $= (endsWith), and *= (matches). 
 
 ```
 FIND MetaData
