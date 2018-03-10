@@ -75,7 +75,7 @@ ASK FreeText [OptionalMetaData]
 ````
 Example
 ```
-ASK Would you like to play a hand?
+ASK Would you like to play a hand? {speed=fast}
 ```
 
 ***
@@ -113,7 +113,7 @@ DO TheLabel [OptionalMetaData]
 ```
 Example
 ```
-DO #LoseGrimace [strength=5]
+DO #LoseGrimace {strength=5}
 ```
 
 ***
@@ -149,8 +149,8 @@ FIND {day=monday,level=10,emotion=happy}
 FIND {day!=monday,level>=10,emotion^=h}
 FIND {day!=monday,level<10,emotion*=(happy|excited)}
 
-FIND {emotion=happy} // if 'emotion' key exists, it must match
-FIND {!emotion=happy} // 'emotion' key must exist _and_ match
+FIND {emotion=happy} // if 'emotion' key exists, it must equal 'happy'
+FIND {!emotion=happy} // 'emotion' key MUST exist and must equal 'happy'
 ```
 
 ***
