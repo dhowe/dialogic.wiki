@@ -158,7 +158,7 @@ FIND {!emotion=happy} // 'emotion' key MUST exist and must equal 'happy'
 
 #### WAIT
 
-WAIT is used to pause for a period of time. The WAIT command accepts a single number specifying the time to wait in seconds. 
+WAIT is used to pause for a period of time. The WAIT command accepts a single number specifying the time to wait in seconds. If no time is specified, the system will wait indefinitely, or until it receives a ResumeEvent
 ```
 WAIT Number
 ```
