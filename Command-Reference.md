@@ -66,7 +66,7 @@ SAY I feel lucky {size=large}
 
 #### ASK
 
-ASK is for prompting the user, and is generally followed by one or more OPT commands. If no OPT commands are supplied, then a simple Yes/No pair is created.
+ASK is for prompting the user, and is generally followed by one or more OPT commands. If no OPT commands are supplied, then a simple Yes/No pair is created. ASK pauses the current chat, after which it waits for a ChoiceEvent object to be returned from the application. Based upon the ChoiceEvent data (which option was selected), the chat will then go to the next chat specified.
 
 The ASK command accepts free text, optionally followed by metadata, which can be used to control various display parameters.
 
@@ -158,7 +158,7 @@ FIND {!emotion=happy} // 'emotion' key MUST exist and must equal 'happy'
 
 #### WAIT
 
-WAIT is used to pause for a period of time. The WAIT command accepts a single number specifying the time to wait in seconds. If no time is specified, the system will wait indefinitely, or until it receives a ResumeEvent
+WAIT is used to pause for a period of time. The WAIT command accepts a single number specifying the time to wait in seconds. If no time is specified, the system will wait until it receives a ResumeEvent, after which it will continue with the current chat.
 ```
 WAIT Number
 ```
