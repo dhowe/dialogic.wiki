@@ -63,7 +63,7 @@ Thanks for coming
 SAY I feel lucky {size=large}
 ```
 
-In multi-speaker environments, SAY commands (also ASK, DO, and others) can be assigned to a specific ACTOR, which may or may not be the default actor. If no actor is specified, then the default actor is used. To specify a different actor than the default, prepend the actor's name followed by a colon to the command, as follows:
+In multi-speaker environments, SAY commands (also ASK, DO, and others) can be assigned to a specific ACTOR, which may or may not be the default actor. If no actor is specified, then the default actor is used. To specify a different actor than the default, add the actor's name to the metadata, or prepend it followed by a colon to the command, as follows:
 
 ```
 CHAT Game
