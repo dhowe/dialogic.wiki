@@ -72,7 +72,7 @@ Chen:DO #SnapFingers
 Chen:ASK What are the stakes?
 ```
 
-As the SAY command is optional, it can be omitted with speakers as well:
+As the SAY command is optional, it can be omitted with actors as well:
 
 ```
 CHAT Game
