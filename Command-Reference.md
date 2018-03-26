@@ -12,6 +12,7 @@ Help test the [Dialogic Linter](http://138.16.162.16:8080/glint)...
 | **METADATA** | Is specified with KEY-VALUE pairs using the following format: `{key1=value1, key2=value2, key3 = value3 }`|
 | **KEY** | Metadata _keys_ must be a single word (no spaces) and start with a letter or underscore |
 | **VALUE** | Metadata _values_ may be a Number, a Boolean (true, false), or a _string_ (no spaces)  |
+| **ACTOR** | A pre-defined entity to which commands (SAY, DO, ASK, etc.) can be assigned.  |
 
 <!--
 If a string VALUE contains a space, it _must_ be enclosed in quotes, as follows:
