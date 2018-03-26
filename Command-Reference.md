@@ -62,8 +62,26 @@ Thanks for coming
 SAY I feel lucky {size=large}
 ```
 
-***
+In multi-speaker environments, SAY commands (also ASK, DO, and others) can be assigned to a specific ACTOR, which may or may not be the default actor. If no actor is specified, then the default actor is used. To specify a different actor than the default, prepend the actor's name followed by a colon to the command, as follows:
 
+```
+CHAT Game
+Jane:SAY Welcome to the table.
+Chen:SAY I feel lucky {size=large}
+Chen:DO #SnapFingers
+Chen:ASK What are the stakes?
+```
+
+As the SAY command is optional, it can be omitted with speakers as well:
+
+```
+CHAT Game
+Jane: Welcome to the table.
+Chen: I feel lucky tonite {size=large}
+Jane: You are going down! {style=loud}
+```
+
+***
 
 #### ASK
 
