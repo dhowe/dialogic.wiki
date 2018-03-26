@@ -51,7 +51,7 @@ SAY allows a character to speak. SAY is the _default_ command. If a line does no
 The SAY command accepts free text, optionally followed by metadata, which can be used to control various display parameters.
 
 ```
-[SAY] FreeText [OptionalMetaData]
+SAY FreeText [OptionalMetaData]
 ````
 
 Example
@@ -87,7 +87,7 @@ ASK Would you like to play a hand? {speed=fast}
 OPT is used when prompting the user, and generally follows an ASK command. Each OPT specifies an option that the user can choose.
 
 ```
-[OPT] FreeText [#LABEL]
+OPT FreeText [#LABEL]
 ```
 
 Example
