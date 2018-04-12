@@ -32,6 +32,26 @@ verb = want | hate | like | love
 SAY $start
 ````
 
+#### Operators
+Two useful operators for longer grammars are += and |=. The first appends more text to a variable as follows:
+
+````
+SET greeting = hello
+SET greeting += and good evening
+
+// this is the equivalent of 
+
+SET greeting = hello and good evening
+````
+
+The second appends an additional choice to the variable
+
+````
+SET greeting = hello
+SET greeting |= good evening
+SAY $greeting // -> either "hello" OR "good evening"
+````
+
 #### Scoping
 The variables you create in a chat with SET are scoped to the chat itself. This means that you don't have to worry about having rules in more than one chat with the same name. However sometimes you actually do want to access a variable from another chat, and you can do this by preceding the variables with the chat's label. In the example below, I create two chats, then call the first from the second.
 
