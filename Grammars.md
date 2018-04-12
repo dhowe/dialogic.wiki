@@ -33,7 +33,7 @@ SAY $start
 ````
 
 #### Operators
-Two useful operators for longer grammars are += and |=. The first appends more text to a variable as follows:
+Two useful operators for longer grammars are += and |=. The first appends more text to the variable's value as follows:
 
 ````
 SET greeting = hello
@@ -44,7 +44,7 @@ SET greeting += and good evening
 SET greeting = hello and good evening
 ````
 
-The second appends an additional choice to the variable
+The second appends an additional choice to the variable:
 
 ````
 SET greeting = hello
