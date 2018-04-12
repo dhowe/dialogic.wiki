@@ -19,7 +19,7 @@ You can give it a try [on this page](http://138.16.162.16:8080/glint/) by pastin
 
 &nbsp;
 
-#### OPTIONS:
+#### MORE OPTIONS
 
 If you don't like typing SET all the time, you can set the Chat's default-command to 'SET' so that it knows to use SET (instead of the usual SAY) when the line does not start with a command. Here is the same grammar as above, with this one change:
 
@@ -32,7 +32,7 @@ verb = want | hate | like | love
 SAY $start
 ````
 
-#### Scoping:
+#### Scoping
 The variables you create in a chat with SET are scoped to the chat itself. This means that you don't have to worry about having rules in more than one chat with the same name. However sometimes you actually do want to access a variable from another chat, and you can do this by preceding the variables with the chat's label. In the example below, I create two chats, then call the first from the second.
 
 ````
@@ -55,7 +55,7 @@ Hello 			 // from the 1st chat, and
 They love bread. // or something similar, from the 2nd
 ````
 
-#### Grouping:
+#### Grouping
 
 Like in other parts of Dialogic, you can use parentheses to group OR commands. For example, the three lines below have different meanings:
 
