@@ -69,7 +69,7 @@ SAY $start
 SAY $chat1.start
 ````
 
-Running Chat2 will generate two lines of output:
+Running chat2 will generate two lines of output:
 ````
 Hello 			 // from the 1st chat, and
 They love bread. // or something similar, from the 2nd
