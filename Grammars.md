@@ -3,7 +3,7 @@
 Context-free grammars can be a useful way of generating variety in dialog. To create grammars in Dialogic, you can use the SET command to define your rules. Here is a simple example:
 
 ```
-CHAT TheLabel [OptionalMetaData]
+CHAT TheLabel {a=b,c=d}
 SET start = <subject> <verb> <object>
 SET subject = I | You | They
 SET object = coffee | bread | milk
