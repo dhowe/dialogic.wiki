@@ -32,6 +32,49 @@ verb = want | hate | like | love
 SAY $start
 ````
 
+##### Scoping:
+The variables you create in a chat with SET are scoped to the chat itself. This means that you don't have to worry about having rules in more than one chat with the same name. However sometimes you actually do want to access a variable from another chat, and you can do this by preceding the variables with the chat's label. In the example below, I create two chats, then call the first from the second.
+
+````
+CHAT Chat1
+SET start = <subject> <verb> <object>.
+SET subject = I | You | They
+SET object = coffee | bread | milk
+SET verb = want | hate | like | love
+SAY $start
+
+CHAT Chat2
+SET start = Hello
+SAY $start
+SAY $Chat1.start
+````
+
+Running Chat2 will generate two lines of output:
+````
+Hello 			 // from the 1st chat, and
+They love bread. // or something similar, from the 2nd
+````
+
+##### Grouping:
+
+Like in other parts of Dialogic, you can use parentheses to group OR commands. For example, the three lines below have different meanings:
+
+````
+SET start =  <A> | <B> | <C>
+SET start = (<A> | <B>)  <C> 
+SET start =  <A>  (<B> | <C>)
+````
+
+The first chooses between A, B, and C with equal probability. The second chooses _first_ between A and B, then appends C. The third starts with A, then chooses B or C.
+
+In the following example, the parentheses allow one to choose between different kinds of subjects, followed by the verb and object.
+
+````
+SET start = The (<human-subject> | (alien-subject) <verb> <object>.
+````
+
+
+
 
 
 &nbsp;
