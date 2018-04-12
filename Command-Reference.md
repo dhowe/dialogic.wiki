@@ -202,7 +202,7 @@ SET Rounds = 2
 SAY You have completed $Rounds levels
 ```
 
-You can also use SETs to create [context-free grammars]()
+You can also use SETs to create [context-free grammars](https://github.com/dhowe/dialogic/wiki/Grammars)
 
 ***
 
