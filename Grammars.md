@@ -1,7 +1,7 @@
 Context-free grammars can be a useful way of generating structured variety in dialogs. To create grammars in Dialogic, you can use the [SET](https://github.com/dhowe/dialogic/wiki/Command-Reference#set) command to define your rules. Here is a simple example:
 
 ```
-CHAT MyGrammar {noStart=true}
+CHAT myGrammar {noStart=true}
 SET start = <subject> <verb> <object>.
 SET subject = I | You | They
 SET object = coffee | bread | milk
@@ -24,7 +24,7 @@ You can give it a try [on this page](http://138.16.162.16:8080/glint/) by pastin
 If you don't like typing SET all the time, you can set the Chat's default-command to 'SET' so that it knows to use SET (instead of the usual SAY) when the line does not start with a command. Here is the same grammar as above, with this one change:
 
 ````
-CHAT MyGrammar {noStart=true,defaultCmd=SET}
+CHAT myGrammar {noStart=true,defaultCmd=SET}
 start = <subject> <verb> <object>.
 subject = I | You | They
 object = coffee | bread | milk
@@ -56,17 +56,17 @@ SAY $greeting // -> either "hello" OR "good evening"
 The variables you create in a chat with SET are scoped to the chat itself. This means that you don't have to worry about having rules in more than one chat with the same name. However sometimes you actually do want to access a variable from another chat, and you can do this by preceding the variables with the chat's label. In the example below, I create two chats, then call the first from the second.
 
 ````
-CHAT Chat1
+CHAT chat1
 SET start = <subject> <verb> <object>.
 SET subject = I | You | They
 SET object = coffee | bread | milk
 SET verb = want | hate | like | love
 SAY $start
 
-CHAT Chat2
+CHAT chat2
 SET start = Hello
 SAY $start
-SAY $Chat1.start
+SAY $chat1.start
 ````
 
 Running Chat2 will generate two lines of output:
