@@ -193,14 +193,16 @@ WAIT 3.5
 
 SET is used to create or modify a variable. Variables generally originate from the game environment itself, but can also be created, accessed or modified within Dialogic. 
 ```
-SET Label Value
+SET Label = Value
 ```
 Example
 ```
 CHAT c1
-SET Rounds 2
+SET Rounds = 2
 SAY You have completed $Rounds levels
 ```
+
+You can also use SETs to create [context-free grammars]()
 
 ***
 
