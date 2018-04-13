@@ -204,7 +204,8 @@ SAY You have completed $Rounds levels
 
 You can also use SETs to create [context-free grammars](https://github.com/dhowe/dialogic/wiki/Grammars)
 
-#####Scoping
+##### Scoping
+
 Variables created as above are scoped _to the_ CHAT itself. To create (or change) a global variable, 
 prepend the dollar sign (on the left-side of the '=') as follows:
 
