@@ -49,7 +49,7 @@ The second appends an additional choice to the variable:
 ````
 SET greeting = hello
 SET greeting |= good evening
-SAY $greeting // -> either "hello" OR "good evening"
+SAY $greeting // result: either "hello" OR "good evening"
 ````
 
 #### Scoping
