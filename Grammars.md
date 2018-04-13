@@ -2,7 +2,7 @@ Context-free grammars can be a useful way of generating structured variety in di
 
 ```
 CHAT myGrammar {noStart=true}
-SET start = <subject> <verb> <object>.
+SET start = $subject $verb $object.
 SET subject = I | You | They
 SET object = coffee | bread | milk
 SET verb = want | hate | like | love
@@ -25,7 +25,7 @@ If you don't like typing SET all the time, you can set the Chat's default-comman
 
 ````
 CHAT myGrammar {noStart=true,defaultCmd=SET}
-start = <subject> <verb> <object>.
+start = $subject $verb $object.
 subject = I | You | They
 object = coffee | bread | milk
 verb = want | hate | like | love
@@ -57,7 +57,7 @@ The variables you create in a chat with SET are scoped to the chat itself. This 
 
 ````
 CHAT chat1
-SET start = <subject> <verb> <object>.
+SET start = $subject $verb $object.
 SET subject = I | You | They
 SET object = coffee | bread | milk
 SET verb = want | hate | like | love
@@ -80,9 +80,9 @@ They love bread. // or something similar, from the 2nd
 Like in other parts of Dialogic, you can use parentheses to group OR commands. For example, the three lines below have different meanings:
 
 ````
-SET start =  <A> | <B> | <C>
-SET start = (<A> | <B>)  <C> 
-SET start =  <A>  (<B> | <C>)
+SET start =  $A | $B | $C
+SET start = ($A | $B)  $C 
+SET start =  $A  ($B | $C)
 ````
 
 The first chooses between A, B, and C with equal probability. The second chooses _first_ between A and B, then appends C. The third starts with A, then chooses B or C.
@@ -90,10 +90,8 @@ The first chooses between A, B, and C with equal probability. The second chooses
 In the following example, the parentheses allow one to choose between different kinds of subjects, followed by the verb and object.
 
 ````
-SET start = The (<human-subject> | (alien-subject) <verb> <object>.
+SET start = The ($human-subject | $alien-subject $verb $object.
 ````
-
-
 
 
 
