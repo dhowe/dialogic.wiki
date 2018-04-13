@@ -11,7 +11,7 @@ SAY $start
 
 The first line above sets the name for the [CHAT](https://github.com/dhowe/dialogic/wiki/Command-Reference#chat), as usual. Each of the lines starting with SET creates a new variable with the specified name (to the left of the equals) and its value (to the right of the equals). Whenever we use one of those variables (as in the last SAY line), Dialogic looks it up and replaces it with its value. 
 
-So, when we get to the last line, Dialogic looks for the variable called $start, and replaces it with the string "<subject> <verb> <object>". The less-than and greater-than signs tell dialogic that each of the words "subject", "verb" and "object" will also be rules to lookup. IF we look up 'subject', we get the string "I | You | They". As in other parts of the Dialogic, the '|' means OR, and so one of the 3 options will be selected with equal probability. This process continues until all rules and variables are replaced, and there is only text remaining.
+So, when we get to the last line, Dialogic looks for the variable called $start, and replaces it with the string "$subject $verb $object.". The '$' character tells dialogic that each of the words "subject", "verb" and "object" will also be rules to lookup. If we look up 'subject', we get the string "I | You | They". As in other parts of the Dialogic, the '|' means OR, and so one of the 3 options will be selected with equal probability. This process continues until all rules and variables are replaced, and there is only text remaining.
 
 Some of the outputs you might with the above grammar include: 'I want love.' or 'They hate milk.' or 'You like coffee.'
 
@@ -21,7 +21,8 @@ You can give it a try [on this page](http://138.16.162.16:8080/glint/) by pastin
 
 #### MORE OPTIONS
 
-If you don't like typing SET all the time, you can set the Chat's default-command to 'SET' so that it knows to use SET (instead of the usual SAY) when the line does not start with a command. Here is the same grammar as above, with this one change:
+If you don't like typing "SET" all the time, you can set the Chat's default-command to 'SET'm so that it knows to use SET (instead of the usual SAY) when the line does not start with a command. 
+Here is the same grammar as above, with this one change:
 
 ````
 CHAT myGrammar {noStart=true,defaultCmd=SET}
@@ -53,7 +54,7 @@ SAY $greeting // result: either "hello" OR "good evening"
 ````
 
 #### Scoping
-The variables you create in a chat with SET are scoped to the chat itself. This means that you don't have to worry about having rules in more than one chat with the same name. However sometimes you actually do want to access a variable from another chat, and you can do this by preceding the variables with the chat's label. In the example below, I create two chats, then call the first from the second.
+The variables you create in a chat with SET are scoped to the CHAT itself. This means that you don't have to worry about overwriting rules in another chat which might have the same name. However, sometimes you actually do want to access a variable from another chat... You can do this by preceding the variables with the chat's label. In the example below, I create two chats, then call the first from the second.
 
 ````
 CHAT chat1
