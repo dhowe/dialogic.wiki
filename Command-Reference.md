@@ -204,13 +204,15 @@ SAY You have completed $Rounds levels
 
 You can also use SETs to create [context-free grammars](https://github.com/dhowe/dialogic/wiki/Grammars)
 
-Scoping: variables created as above are scoped _to the_ CHAT itself. To create (or change) a global variable, 
-use the dollar sign as follows:
+#####Scoping
+Variables created as above are scoped _to the_ CHAT itself. To create (or change) a global variable, 
+prepend the dollar sign (on the left-side of the '=') as follows:
 
 ```
 CHAT c1
 SET $GameLevel = 2
 ```
+
 ***
 
 &nbsp;
