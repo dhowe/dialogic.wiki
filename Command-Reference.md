@@ -221,7 +221,7 @@ Variables next to punctuation are generally not a problem (see the first two-exa
 ```
 CHAT c1
 SAY Welcome to Level $GameLevel.
-SAY Welcome to the $GameLevel!
+SAY Welcome to the Level $GameLevel!
 SAY Welcome toLevel ${GameLevel}-part2
 ```
 
