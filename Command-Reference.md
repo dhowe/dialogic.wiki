@@ -220,9 +220,9 @@ Variables next to punctuation are generally not a problem (see the first two-exa
 
 ```
 CHAT c1
-SET Welcome to Level $GameLevel.
-SET Welcome to the $GameLevel!
-SET Welcome toLevel ${GameLevel}-part2
+SAY Welcome to Level $GameLevel.
+SAY Welcome to the $GameLevel!
+SAY Welcome toLevel ${GameLevel}-part2
 ```
 
 ***
