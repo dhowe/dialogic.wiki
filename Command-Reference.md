@@ -214,6 +214,17 @@ CHAT c1
 SET $GameLevel = 2
 ```
 
+##### Bracketing
+
+Variables next to punctuation are generally not a problem (see the first two-examples below). However, sometimes it is necessary to mark the end of a variable, which you can do with curly braces (as in the 3rd example below).
+
+```
+CHAT c1
+SET Welcome to Level $GameLevel.
+SET Welcome to the $GameLevel!
+SET Welcome toLevel ${GameLevel}-part2
+```
+
 ***
 
 &nbsp;
