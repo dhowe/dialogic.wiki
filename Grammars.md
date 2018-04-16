@@ -21,7 +21,7 @@ You can give it a try [on this page](http://138.16.162.16:8080/glint/) by pastin
 
 #### MORE OPTIONS
 
-If you don't like typing "SET" all the time, you can set the Chat's default-command to 'SET'm so that it knows to use SET (instead of the usual SAY) when the line does not start with a command. 
+If you don't like typing "SET" all the time, you can set the Chat's default-command, so that it will use SET (instead of the usual SAY) when the line does not start with a command. 
 Here is the same grammar as above, with this one change:
 
 ````
@@ -34,7 +34,7 @@ SAY $start
 ````
 
 #### Operators
-Two useful operators for longer grammars are += and |=. The first appends more text to the variable's value as follows:
+Two useful operators for longer grammars are += and |=. The first appends text to the variable's value as follows:
 
 ````
 SET greeting = hello
@@ -50,11 +50,12 @@ The second appends an additional choice to the variable:
 ````
 SET greeting = hello
 SET greeting |= good evening
+
 SAY $greeting // result: either "hello" OR "good evening"
 ````
 
 #### Scoping
-The variables you create in a chat with SET are scoped to the CHAT itself. This means that you don't have to worry about overwriting rules in another chat which might have the same name. However, sometimes you actually do want to access a variable from another chat... You can do this by preceding the variables with the chat's label. In the example below, I create two chats, then call the first from the second.
+The variables you create in a chat with SET are scoped to the CHAT itself. This means that you don't have to worry about overwriting rules in another chat which might have the same name. However, sometimes you actually do want to access a variable from another chat... You can do this by preceding the variables with the chat's label. In the example below, I create two chats, then call variables in the first from the second.
 
 ````
 CHAT chat1
