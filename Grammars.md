@@ -68,7 +68,7 @@ SAY $start
 CHAT chat2
 SET start = Hello
 SAY $start
-SAY $chat1.start
+SAY #chat1.start
 ````
 
 Running chat2 will generate two lines of output:
