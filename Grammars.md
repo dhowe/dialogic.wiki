@@ -92,7 +92,7 @@ The first chooses between A, B, and C with equal probability. The second chooses
 In the following example, the parentheses allow one to choose between different kinds of subjects, followed by the verb and object.
 
 ````
-SET start = The ($human-subject | $alien-subject $verb $object.
+SET start = The ($human-subject | $alien-subject) $verb $object.
 ````
 
 
