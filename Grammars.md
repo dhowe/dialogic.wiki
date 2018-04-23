@@ -99,11 +99,9 @@ SET start = The ($human-subject | $alien-subject) $verb $object.
 You can call functions on variables and groups in your grammar as well. These will be executed _after_ all substitutions are made. These can be the usual string functions, or one of the Dialogic-specific extension functions. For example:
 
 ````
-SAY Wait, is that (cat | dog | artichoke).articlize()?
+SAY (cat | dog | artichoke).articlize()?
 
-// -> 'Wait is that a cat' OR
-// -> 'Wait is that a dog' OR
-// -> 'Wait is that an artichoke'
+// -> 'a cat' OR 'a dog' OR 'an artichoke'
 ````
 
 &nbsp;
