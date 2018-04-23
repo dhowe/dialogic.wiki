@@ -96,7 +96,7 @@ SET start = The ($human-subject | $alien-subject) $verb $object.
 ````
 
 #### Functions
-You can call functions on variables and groups in your grammar as well. These will be executed _after_ all substitutions are made. These can be the usual string functions:
+You can call functions on variables and groups in your grammar as well. These will be executed _after_ all substitutions are made, and can be the usual string functions:
 
 ````
 SAY the (cat | dog | artichoke).ToUpper()!
