@@ -110,13 +110,13 @@ For example:
 ````
 SAY (cat | dog | artichoke).articlize()?
 
-// -> 'a cat' OR 'a dog' OR 'an artichoke'
+// -> 'a cat?' OR 'a dog?' OR 'an artichoke?'
 ````
 <!--
 ````
 SAY (cat | dog | artichoke).articlize().capitalize()?
 
-// -> 'a cat' OR 'a dog' OR 'an artichoke'
+// -> 'a cat?' OR 'a dog?' OR 'an artichoke?'
 ````
 -->
 
