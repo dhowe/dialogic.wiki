@@ -214,6 +214,16 @@ CHAT c1
 SET $GameLevel = 2
 ```
 
+To access a variable within a different Chat, use its label as follows:
+
+```
+CHAT c1
+SET Level = 2
+
+CHAT c2
+SAY You are on Level #c1.Level
+```
+
 ##### Bracketing
 
 Variables next to punctuation are generally not a problem (see the first two-examples below). However, sometimes it is necessary to mark the end of a variable, which you can do with curly braces (as in the 3rd example below).
