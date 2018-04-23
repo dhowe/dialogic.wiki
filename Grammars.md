@@ -95,6 +95,15 @@ In the following example, the parentheses allow one to choose between different 
 SET start = The ($human-subject | $alien-subject) $verb $object.
 ````
 
+#### Functions
+You can call functions on variables in your grammar as well. These can be the usual string functions, or one of the Dialogic-specific extension functions.
 
+````
+SAY Wait, is that (cat | dog | artichoke).articlize()?
+
+// Wait is that a cat OR
+// Wait is that a dog OR
+// Wait is that an artichoke
+````
 
 &nbsp;
