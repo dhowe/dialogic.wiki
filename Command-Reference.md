@@ -33,7 +33,7 @@ The CHAT command accepts a required LABEL, followed, optionally, by metadata, wh
 CHAT TheLabel [OptionalMetaData]
 ````
 
-Example
+##### Example
 ```
 CHAT Start
 SAY Hello
@@ -55,7 +55,7 @@ The SAY command accepts free text, optionally followed by metadata, which can be
 SAY FreeText [OptionalMetaData]
 ````
 
-Example
+##### Example
 ```
 CHAT LevelTwo
 SAY Welcome to the table.
@@ -93,7 +93,7 @@ The ASK command accepts free text, optionally followed by metadata, which can be
 ```
 ASK FreeText [OptionalMetaData]
 ````
-Example
+##### Example
 ```
 ASK Would you like to play a hand? {speed=fast}
 ```
@@ -109,7 +109,7 @@ OPT is used when prompting the user, and generally follows an ASK command. Each 
 OPT FreeText [#LABEL]
 ```
 
-Example
+##### Example
 ```
 CHAT LevelOne
 ASK Would you like to play a hand?
@@ -131,7 +131,7 @@ DO is used to trigger actions (animations, transitions, sounds, etc.) in the gam
 ```
 DO TheLabel [OptionalMetaData]
 ```
-Example
+##### Example
 ```
 DO #LoseGrimace {strength=5}
 ```
@@ -144,7 +144,7 @@ GO accepts a single LABEL used to specify the next CHAT to jump to.
 ```
 GO TheLabel
 ```
-Example
+##### Example
 ```
 GO #Chat27
 ```
@@ -163,7 +163,7 @@ FIND allows comparison operators in its metadata, including: >, <, >=, <=, != (n
 ```
 FIND MetaData
 ```
-Example
+##### Example
 ```
 FIND {day=monday,level=10,emotion=happy}
 FIND {day!=monday,level>=10,emotion^=h}
