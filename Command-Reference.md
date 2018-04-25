@@ -182,7 +182,7 @@ WAIT is used to pause for a period of time. The WAIT command accepts a single nu
 ```
 WAIT Number
 ```
-Example
+##### Example
 ```
 WAIT 3.5
 ```
@@ -195,7 +195,7 @@ SET is used to create or modify a variable. Variables generally originate from t
 ```
 SET Label = Value
 ```
-Example
+##### Example
 ```
 CHAT c1
 SET Rounds = 2
