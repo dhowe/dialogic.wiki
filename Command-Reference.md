@@ -214,15 +214,16 @@ CHAT c1
 SET $GameLevel = 2
 ```
 
-To access a variable within a different Chat, use its label as follows:
+If you have a set of variables that you want to share between many chats, you can define them in a single chat with the metadata tag "preload=true". This will ensure that these variables are placed in the global scope _before_ any other chats are run:
 
 ```
-CHAT c1
-SET Level = 2
-
-CHAT c2
-SAY You are on Level #c1.Level
+CHAT setSomeVars {preload=true}
+SET $a = hello
+SET $b = dog
+SET $c = 12
 ```
+
+
 
 ##### Bracketing
 
