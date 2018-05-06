@@ -1,4 +1,3 @@
-Help test the [Dialogic Linter](http://138.16.162.16:8080/glint)...
 
 [CHAT](#chat), [SAY](#say), [ASK](#ask), [OPT](#opt), [DO](#do), [GO](#go), [FIND](#find), [WAIT](#wait), [SET](#set)
 
