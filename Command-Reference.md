@@ -236,6 +236,9 @@ SAY Welcome to the Level $GameLevel!
 SAY Welcome to Level ${GameLevel}-part2
 ```
 
+##### Variable Transformations
+Variables can be transformed, just like any other dynamic text in Dialogic. For more info, see [Transforms](/dhowe/dialogic/#transforms)
+
 ***
 
 &nbsp;
