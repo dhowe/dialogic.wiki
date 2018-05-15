@@ -15,7 +15,7 @@ So, when we get to the last line, Dialogic looks for the variable called $start,
 
 Some of the outputs you might with the above grammar include: 'I want love.' or 'They hate milk.' or 'You like coffee.'
 
-You can give it a try [on this page](http://138.16.162.16:8080/glint/) by pasting in your grammar, then pressing 'Validate' to check the syntax, then 'Execute' to run the last Command on the page (in this case, the SAY command).
+You can give it a try [on this page](http://rednoise.org:8082/dialogic/editor/) by pasting in your grammar, then pressing 'Validate' to check the syntax, then 'Execute' to run the last Command on the page (in this case, the SAY command).
 
 &nbsp;
 
