@@ -25,7 +25,7 @@ If a string VALUE contains a space, it _must_ be enclosed in quotes, as follows:
 
 #### CHAT
 
-Each section of text in a Dialogic script is known as a CHAT. Each CHAT has a unique LABEL and contains one or more COMMANDS. When a CHAT is run, each COMMAND is executed in order, until all have been run, or the system jumps to a new CHAT. 
+Each section of text in a Dialogic script is known as a CHAT. Each CHAT has a unique LABEL and contains one or more COMMANDS. When a CHAT is run, each COMMAND is executed in order, until all have been run, or the system branches to a new CHAT. 
 
 The CHAT command accepts a required LABEL, followed, optionally, by metadata, which can be used with the FIND command to search for CHATs matching desired criteria.
 
