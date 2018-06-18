@@ -173,6 +173,12 @@ FIND {emotion=happy} // if 'emotion' key exists, it must equal 'happy'
 FIND {!emotion=happy} // 'emotion' key MUST exist and must equal 'happy'
 ```
 
+Note that the fuzzy search algorithm used to find the optimal chat will not return an empty set. Instead it will relax the given constraints until a match is found (or it will throw an exception). However, if this is not the desired behavior, prepending the double-strict operator (!!) to a key will ensure that the constraint will never be relaxed. 
+
+````
+FIND {!!emotion=happy} // 'emotion' key MUST exist, must equal 'happy', and will not be relaxed
+````
+
 ***
 
 
