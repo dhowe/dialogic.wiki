@@ -122,8 +122,9 @@ OPT Sure #ChooseGame
 OPT No Thanks #Goodbye
 ```
 
-***
+If no label is provided for an OPT command, the text will be output and the chat will continue to the commands following the ASK/OPTs
 
+***
 
 #### DO
 
