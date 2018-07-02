@@ -86,7 +86,7 @@ Jane: You are going down! {style=loud}
 
 #### ASK
 
-ASK is for prompting the user, and is generally followed by one or more OPT commands. If no OPT commands are supplied, then a simple Yes/No pair is created. ASK pauses the current chat, after which it waits for a ChoiceEvent object to be returned from the application. Based upon the ChoiceEvent data (which option was selected), the chat will then go to the next chat specified.
+ASK is for prompting the user, and is generally followed by one or more OPT commands. If no OPT commands are supplied, then a simple Yes/No pair is created. ASK pauses the current chat, after which it waits for a ChoiceEvent object to be returned from the application. Based upon the ChoiceEvent data (specifying which option was selected), the chat will then go to the next chat specified. When that next chat has completed, control returns to the chat containing the ASK/OPTs.
 
 The ASK command accepts free text, optionally followed by metadata, which can be used to control various display parameters.
 
