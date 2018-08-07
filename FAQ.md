@@ -2,6 +2,8 @@
 
 A set of tools for easily creating and executing interactive natural language dialog
 
+&nbsp;
+
 ### What tools does Dialogic provide?
 
 #### A scripting language and interpreter (DSL)
@@ -33,8 +35,16 @@ Command extensions (TypeDef)
 Grammars (plus extensions)
 Fuzzy-Search & Constraints
 
+&nbsp;
+
 ### How can I see Dialogic in action
+
+&nbsp;
 
 ### How can I try Dialogic
 
+&nbsp;
+
 ### What about licensing?
+
+&nbsp;
