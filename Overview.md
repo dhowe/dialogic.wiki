@@ -1,8 +1,10 @@
 ## What is it?
 
+A framework for easily creating and executing interactive natural language dialog
+
 ### A scripting language (DSL)
 
-
+A bespoke domain-specific programming language (or DSL) for intuitive authoring of scripts integrating generative and scripted content, with real-time variation based on system state
 
 * extensible
   * transforms
