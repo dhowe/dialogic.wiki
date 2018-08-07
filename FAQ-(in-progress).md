@@ -31,13 +31,13 @@ A platform-agnostic environment for executing Dialogic scripts. Can be run alone
 * Grammars (plus extensions)
 * Fuzzy-Search with constraints
 * Thread-safe, asynchronous
-* [Snapshots](#serialization) (serialization)
+* [Snapshots](https://github.com/dhowe/dialogic/#serialization) (serialization)
 
 &nbsp;
 
 ### Can I customize Dialogic for my own use?
 
-Yes. Dialogic is designed to be customizable. The scripting language can be easily extended with custom [commands](), [transforms](), and [validators](). 
+Yes. Dialogic is designed to be customizable. The scripting language can be easily extended with custom [commands](), [transforms](https://github.com/dhowe/dialogic/#transformations), and [validators](). 
 
 ### How can I see Dialogic in action?
 
