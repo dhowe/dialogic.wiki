@@ -25,6 +25,8 @@ A platform-agnostic environment for executing scripts written in the scripting l
 * partial script checking (highlight/check)
 * or use your editor of choice
 
+&nbsp;
+
 ### What features does Dialogic support?
 
 #### Fuzzy-search
