@@ -4,9 +4,9 @@
 
 ### A scripting language (DSL)
  * extensible
-  * transforms
-  * validators
-  * commands
+  ** transforms
+  ** validators
+  ** commands
 
 	
 ### A runtime environment (fast, agnostic)
