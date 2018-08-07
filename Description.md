@@ -3,10 +3,11 @@
 ## What is it?
 
 ### A scripting language (DSL)
- * extensible
-  ** transforms
-  ** validators
-  ** commands
+
+* extensible
+  * transforms
+  * validators
+  * commands
 
 	
 ### A runtime environment (fast, agnostic)
