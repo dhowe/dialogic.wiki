@@ -28,10 +28,10 @@ A platform-agnostic environment for executing Dialogic scripts. Can be run alone
 
 * Late-binding variables
 * Late-resolution of groups
-* Grammars (plus extensions)
-* Fuzzy-Search with constraints
-* Thread-safe, asynchronous
+* Generative [Grammars](https://github.com/dhowe/dialogic/wiki/Grammars)
+* [Fuzzy search](https://github.com/dhowe/dialogic/wiki/Command-Reference#find) with constraints
 * [Snapshots](https://github.com/dhowe/dialogic/#serialization) (serialization)
+* Thread-safe, asynchronous
 
 &nbsp;
 
