@@ -26,8 +26,8 @@ A platform-agnostic environment for executing scripts written in the scripting l
 
 ### What features does Dialogic support?
 
-#### Fuzzy-search
-#### Snapshots (serialization)
+##### Fuzzy-search
+##### Snapshots (serialization)
 #### Late-binding variables
 #### Late-resolution of groups
 #### Grammars (plus extensions)
