@@ -16,9 +16,9 @@ A bespoke scripting language for intuitive authoring of scripts integrating gene
 * partial script checking (highlight/check)
 * or use your editor of choice
 
-#### 3.A runtime environment
+#### 3. A runtime environment
 
-A platform-agnostic environment for executing scripts written in the scripting language. Dialogic can be run alone, via the command-line, in popular tools like Unity 3D, or as part of a custom app.
+A platform-agnostic environment for executing Dialogic scripts. Can be run alone, via the command-line, in popular tools like Unity 3D, or as part of a custom app.
 
 
 &nbsp;
@@ -26,16 +26,14 @@ A platform-agnostic environment for executing scripts written in the scripting l
 
 ### What features does Dialogic support?
 
-* Fuzzy-search
-* Snapshots (serialization)
 * Late-binding variables
 * Late-resolution of groups
 * Grammars (plus extensions)
-* Fuzzy-Search & Constraints
-* Thread-safe and asynchronous
+* Fuzzy-Search with constraints
+* Thread-safe, asynchronous
+* Snapshots (serialization)
 
 &nbsp;
-
 
 ### Can I customize Dialogic for my own use?
 
