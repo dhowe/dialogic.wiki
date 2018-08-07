@@ -234,7 +234,7 @@ SET $c = 12
 
 ##### Bracketing
 
-Variables next to punctuation are generally not a problem (see the first two-examples below). However, sometimes it is necessary to mark the end of a variable, which you can do with parenthese (as in the 3rd example below).
+Variables next to punctuation are generally not a problem (see the first two-examples below). However, sometimes it is necessary to mark the end of a variable, which you can do with parentheses (as in the 3rd example below).
 
 ```
 CHAT c1
