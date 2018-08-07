@@ -1,8 +1,10 @@
-## What is it?
+## What is Dialogic?
 
-A framework for easily creating and executing interactive natural language dialog
+A set of tools for easily creating and executing interactive natural language dialog
 
-### A scripting language (DSL)
+## What tools does Dialogic provide?
+
+### A scripting language and interpreter (DSL)
 
 A bespoke domain-specific programming language (or DSL) for intuitive authoring of scripts integrating generative and scripted content, with real-time variation based on system state
 
@@ -11,7 +13,9 @@ A bespoke domain-specific programming language (or DSL) for intuitive authoring 
   * validators
   * commands
 	
-### A runtime environment (fast, agnostic)
+### A runtime environment
+
+A platform-agnostic environment for executing scripts written in the scripting language. Dialogic can be run alone, via the command-line, in popular tools like Unity 3D, or as part of a custom app.
 
 ### An online editor / linter
 * validate and run dialogic scripts
