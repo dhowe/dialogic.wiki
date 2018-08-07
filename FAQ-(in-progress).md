@@ -31,7 +31,7 @@ A platform-agnostic environment for executing Dialogic scripts. Can be run alone
 * Grammars (plus extensions)
 * Fuzzy-Search with constraints
 * Thread-safe, asynchronous
-* Snapshots (serialization)
+* [Snapshots](#serialization) (serialization)
 
 &nbsp;
 
