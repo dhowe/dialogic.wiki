@@ -6,7 +6,7 @@ An integrated set of tools for easily creating and executing interactive natural
 
 ### What tools does Dialogic provide?
 
-#### 1. A scripting language and interpreter (DSL)
+#### 1. A scripting language (DSL) and interpreter 
 
 A bespoke scripting language for intuitive authoring of scripts integrating generative and scripted content with real-time variation based on system state.
 	
