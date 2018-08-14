@@ -2,6 +2,7 @@
 
 An integrated set of tools for easily creating and executing interactive natural language dialog
 
+
 ### What tools does Dialogic provide?
 
 #### 1. A scripting language and interpreter 
@@ -18,9 +19,6 @@ A bespoke scripting language for intuitive authoring of interactive content, int
 A platform-agnostic environment for executing Dialogic scripts. Can be run alone, via the command-line, in popular tools like Unity 3D, or as part of a custom app.
 
 
-&nbsp;
-
-
 ### What features does Dialogic support?
 
 * Late-binding of local/global variables
@@ -30,19 +28,22 @@ A platform-agnostic environment for executing Dialogic scripts. Can be run alone
 * [Snapshots](https://github.com/dhowe/dialogic/#serialization) (serialization)
 * Thread-safe, asynchronous operation
 
-&nbsp;
+
 
 ### Can I customize Dialogic for my own use?
 
 Yes. Dialogic is designed to be customizable. The scripting language can be easily extended with custom [commands](), [transforms](https://github.com/dhowe/dialogic/#transforms), and [validators](). 
 
+
 ### How can I see Dialogic in action?
 
 &nbsp;
 
+
 ### How can I try Dialogic?
 
 &nbsp;
+
 
 ### What about licensing?
 
