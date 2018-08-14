@@ -1,6 +1,6 @@
 ### What is Dialogic?
 
-An integrated set of tools for easily creating and executing interactive natural language dialog.
+An integrated set of tools for easily creating and executing interactive natural language dialog
 
 &nbsp;
 
