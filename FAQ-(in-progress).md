@@ -2,19 +2,16 @@
 
 An integrated set of tools for easily creating and executing interactive natural language dialog
 
-&nbsp;
-
 ### What tools does Dialogic provide?
 
-#### 1. A scripting language (DSL) and interpreter 
+#### 1. A scripting language and interpreter 
 
-A bespoke scripting language for intuitive authoring of scripts integrating generative and scripted content with real-time variation based on system state.
+A bespoke scripting language for intuitive authoring of interactive content, integrating generative and pre-written elements with real-time variation based on system state.
 	
 #### 2. An online editor / linter
-* validate and run dialogic scripts
-* syntax and error highlighting
-* partial script checking (highlight/check)
-* or use your editor of choice
+* validate and run dialogic scripts online
+* with syntax and error highlighting
+* or use your text editor of choice
 
 #### 3. A runtime environment
 
@@ -26,12 +23,12 @@ A platform-agnostic environment for executing Dialogic scripts. Can be run alone
 
 ### What features does Dialogic support?
 
-* Late-binding variables
+* Late-binding of variables
 * Late-resolution of groups
 * Generative [Grammars](https://github.com/dhowe/dialogic/wiki/Grammars)
 * [Fuzzy search](https://github.com/dhowe/dialogic/wiki/Command-Reference#find) with constraints
 * [Snapshots](https://github.com/dhowe/dialogic/#serialization) (serialization)
-* Thread-safe, asynchronous
+* Thread-safe, asynchronous operation
 
 &nbsp;
 
