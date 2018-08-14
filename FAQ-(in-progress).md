@@ -23,8 +23,8 @@ A platform-agnostic environment for executing Dialogic scripts. Can be run alone
 
 ### What features does Dialogic support?
 
-* Late-binding of variables
-* Late-resolution of groups
+* Late-binding of local/global variables
+* Late-resolution of generative groups
 * Generative [Grammars](https://github.com/dhowe/dialogic/wiki/Grammars)
 * [Fuzzy search](https://github.com/dhowe/dialogic/wiki/Command-Reference#find) with constraints
 * [Snapshots](https://github.com/dhowe/dialogic/#serialization) (serialization)
@@ -45,5 +45,7 @@ Yes. Dialogic is designed to be customizable. The scripting language can be easi
 &nbsp;
 
 ### What about licensing?
+
+Dialogic is free/libre and open-source via the [GPL license](http://www.gnu.org/licenses/gpl.txt)
 
 &nbsp;
