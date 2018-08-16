@@ -1,5 +1,5 @@
 
-[CHAT](#chat), [SAY](#say), [ASK](#ask), [OPT](#opt), [DO](#do), [GO](#go), [FIND](#find), [WAIT](#wait), [SET](#set), OTHERS(#custom)
+[CHAT](#chat), [SAY](#say), [ASK](#ask), [OPT](#opt), [DO](#do), [GO](#go), [FIND](#find), [WAIT](#wait), [SET](#set), [Others](#custom-commands)
 
 | &nbsp; | &nbsp; |
 | ------------- | ------------- |
@@ -250,7 +250,6 @@ Variables can be transformed, just like any other dynamic text in Dialogic. For 
 
 &nbsp;
 
-***
 
 #### Custom Commands
 
