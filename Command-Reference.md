@@ -254,13 +254,14 @@ Variables can be transformed, just like any other dynamic text in Dialogic. For 
 
 #### Custom Commands
 
-Dialogic can be easily extended with custom commands specified at runtime. To do so, you need first to create a subclass of Dialogic.Command that implements the functionality you need. Then register its name and class definition as part of your configuration object, as follows:
+Dialogic can be easily extended with custom commands. To do so, you need first to create a subclass of Dialogic.Command that implements the functionality you need. Then register its name and class definition as part of your configuration object, as follows:
 
  ```C#
- IAppConfig myConfig = new MyAppConfig();
+ var myConfig = new MyAppConfig();
  myConfig.commands = new List<CommandDef> {
    new CommandDef("CUST", typeof(myNamespace.MyCustomCommand))
  };
+runtime = new ChatRuntime(myConfig);
  ```
 
 &nbsp;
