@@ -1,6 +1,6 @@
 ### What is Dialogic?
 
-An integrated set of tools for creating and executing interactive dialog that responds to world state
+An integrated set of tools for creating and executing interactive dialog that responds naturally to world state
 
 ### What tools does Dialogic provide?
 
