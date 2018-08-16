@@ -1,7 +1,6 @@
 ### What is Dialogic?
 
-An integrated set of tools for easily creating and executing interactive natural language dialog
-
+An integrated set of tools for creating and executing interactive dialog that responds to world state
 
 ### What tools does Dialogic provide?
 
@@ -35,6 +34,7 @@ A platform-agnostic environment for executing Dialogic scripts. Can be run alone
 Yes. Dialogic is designed to be customizable. The scripting language can be easily extended with custom [commands](), [transforms](https://github.com/dhowe/dialogic/#transforms), and [validators](). 
 
 
+<!--
 ### How can I see Dialogic in action?
 
 &nbsp;
@@ -44,7 +44,7 @@ Yes. Dialogic is designed to be customizable. The scripting language can be easi
 
 &nbsp;
 
-
+-->
 ### What about licensing?
 
 Dialogic is free/libre and open-source via the [GPL license](http://www.gnu.org/licenses/gpl.txt)
