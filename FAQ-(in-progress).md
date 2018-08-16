@@ -31,7 +31,7 @@ A platform-agnostic environment for executing Dialogic scripts. Can be run alone
 
 ### Can I customize Dialogic for my own use?
 
-Yes. Dialogic is designed to be customizable. The scripting language can be easily extended with custom [commands](), [transforms](https://github.com/dhowe/dialogic/#transforms), and [validators](). 
+Yes. Dialogic is designed to be customizable. The scripting language can be easily extended with custom [commands](https://github.com/dhowe/dialogic/wiki/Command-Reference#custom-commands), [transforms](https://github.com/dhowe/dialogic/#transforms), and [validators](). 
 
 
 <!--
