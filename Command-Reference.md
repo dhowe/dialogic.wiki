@@ -244,7 +244,7 @@ SAY Welcome to Level ($GameLevel)-part2
 ```
 
 ##### Variable Transformations
-Variables can be transformed, just like any other dynamic text in Dialogic. For more info, [see Transformations](/dhowe/dialogic/#transformations)
+Variables can be transformed, just like any other dynamic text in Dialogic. For more info, [see Transforms](/dhowe/dialogic/#transforms)
 
 ***
 
