@@ -254,7 +254,9 @@ Dialogic can be easily extended with custom commands. To do so, you need first t
 
  ```C#
  IAppConfig myConfig = new MyAppConfig();
+
  myConfig.AddCommand("CUST", typeof(myNamespace.MyCustomCommand));
+
  runtime = new ChatRuntime(myConfig);
  ```
 
