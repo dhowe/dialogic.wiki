@@ -49,6 +49,6 @@ Yes. Dialogic is designed to be customizable. The scripting language can be easi
 -->
 ### What about licensing?
 
-Dialogic is free/libre and open-source via the [GPL license](http://www.gnu.org/licenses/gpl.txt)
+Dialogic is free/libre and open-source via the [GPL](http://www.gnu.org/licenses/gpl.txt)
 
 &nbsp;
