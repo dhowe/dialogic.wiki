@@ -12,7 +12,7 @@ A bespoke scripting language for intuitive authoring of interactive content, int
 	
 #### 2. An online editor / linter
 * validate and run dialogic scripts online
-* with syntax and error highlighting
+* with syntax and error highlighting([details](https://github.com/dhowe/dialogic/wiki/Workbench#highlighting-specs))
 * or use your text editor of choice
 
 #### 3. A runtime environment
