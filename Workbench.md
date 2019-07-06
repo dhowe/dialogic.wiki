@@ -1,4 +1,4 @@
-###  Syntax highlighting specification for Dial language-mode:
+###  Syntax highlighting specification for Dial language-mode
 
 <br/>
 
